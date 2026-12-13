@@ -1,0 +1,10 @@
+
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+*.mp4
+runs/
+outputs/
+.DS_Store
